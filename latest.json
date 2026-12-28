@@ -1,1 +1,1 @@
-{"version":"0.4.6","file":"AttestationDesk-0.4.6.update","notes":"The app follows when you press Submit or pay in the browser window yourself, and the Check list also shows processed documents."}
+{"version":"0.4.7","file":"AttestationDesk-0.4.7.update","notes":"Submit is pressed by itself when the filled form matches the checked list. You can turn this off in Settings."}
