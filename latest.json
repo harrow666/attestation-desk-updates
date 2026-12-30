@@ -1,1 +1,1 @@
-{"version":"0.4.9","file":"AttestationDesk-0.4.9.update","notes":"Presses Login on the UAE PASS page and Yes on the question whether to submit the form."}
+{"version":"0.4.10","file":"AttestationDesk-0.4.10.update","notes":"One PDF can hold many police reports. Each one becomes a client, and passport copies are left out."}
