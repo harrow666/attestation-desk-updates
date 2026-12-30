@@ -1,1 +1,1 @@
-{"version":"0.4.7","file":"AttestationDesk-0.4.7.update","notes":"Submit is pressed by itself when the filled form matches the checked list. You can turn this off in Settings."}
+{"version":"0.4.8","file":"AttestationDesk-0.4.8.update","notes":"Chooses UAE Embassy and Consulate abroad by itself, ticks the VFS terms, and waits when the MOFA website is slow."}
