@@ -1,1 +1,1 @@
-{"version":"0.4.8","file":"AttestationDesk-0.4.8.update","notes":"Chooses UAE Embassy and Consulate abroad by itself, ticks the VFS terms, and waits when the MOFA website is slow."}
+{"version":"0.4.9","file":"AttestationDesk-0.4.9.update","notes":"Presses Login on the UAE PASS page and Yes on the question whether to submit the form."}
