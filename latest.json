@@ -1,1 +1,1 @@
-{"version":"0.4.10","file":"AttestationDesk-0.4.10.update","notes":"One PDF can hold many police reports. Each one becomes a client, and passport copies are left out."}
+{"version":"0.4.11","file":"AttestationDesk-0.4.11.update","notes":"New daily work board. Yesterday's unsent payments are asked about first. Auto accept can be turned on in Settings."}
